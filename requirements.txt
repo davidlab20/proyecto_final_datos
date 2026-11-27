@@ -1,0 +1,17 @@
+# Dependencias del proyecto
+numpy
+pandas
+openpyxl
+matplotlib
+wordcloud
+scikit-learn
+gensim
+sentence-transformers
+transformers
+torch
+seaborn
+
+# Dependencias adicionales para ejecutar los notebooks
+jupyter
+ipykernel
+ipywidgets
