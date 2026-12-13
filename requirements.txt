@@ -2,14 +2,16 @@
 numpy
 pandas
 openpyxl
+scipy
 matplotlib
+seaborn
 wordcloud
 scikit-learn
 gensim
 sentence-transformers
 transformers
+accelerate
 torch
-seaborn
 
 # Dependencias adicionales para ejecutar los notebooks
 jupyter
