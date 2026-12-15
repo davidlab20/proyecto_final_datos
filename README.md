@@ -181,3 +181,13 @@ Se construyen seis variables estrictamente no textuales (`totalCost`, `ecMaxCont
    ```
 2. Crear la carpeta `data/` en la raíz del proyecto y colocar los ficheros `projects.xlsx` y `SciVocCodes.xlsx` (excluidos del repositorio por tamaño).
 3. Ejecutar `proyecto_final.ipynb` de principio a fin (se recomienda GPU para el *fine-tuning* de RoBERTa; el cuaderno reutiliza automáticamente los *checkpoints* y *embeddings* si ya existen en `modelos/` y `embeddings/`).
+
+---
+
+## Declaración de contribuciones del equipo
+
+| Integrante | Responsabilidades principales |
+| :--- | :--- |
+| **Alex Vela Merrien** | Integración final del notebook, mejoras metodológicas (TF-IDF, curvas SVC/MLP), extensión de metadatos, README y GitHub. |
+| **David Díaz García** | Análisis exploratorio, representaciones, entrenamiento de modelos, revisión crítica de resultados y repositorio base. |
+| **Jaime Hernández Sagredo** | Modelado / evaluación comparativa, análisis de errores, revisión del informe y preparación de la presentación. |
